@@ -1,0 +1,4 @@
+C:\Users\PC-12\Desktop\10 klas\Zadacha\obj\Debug\net8.0\Zadacha.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-12\Desktop\10 klas\Zadacha\obj\Debug\net8.0\Zadacha.AssemblyInfoInputs.cache
+C:\Users\PC-12\Desktop\10 klas\Zadacha\obj\Debug\net8.0\Zadacha.AssemblyInfo.cs
+C:\Users\PC-12\Desktop\10 klas\Zadacha\obj\Debug\net8.0\Zadacha.csproj.CoreCompileInputs.cache
